@@ -36,15 +36,15 @@ Un reproductor de música web y PWA que reúne en una sola app lo que normalment
 ## Capturas
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/home-desktop-es.png" width="100%" alt="Inicio de Marea en escritorio" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/radio-desktop-es.png" width="100%" alt="Radios de Marea en escritorio" />
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/home-es.png" width="19%" alt="Inicio en móvil" />
-  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/search-es.png" width="19%" alt="Búsqueda" />
-  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/player-es.png" width="19%" alt="Reproductor" />
-  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/lyrics-es.png" width="19%" alt="Letras" />
-  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/library-es.png" width="19%" alt="Biblioteca" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/search-es.png" width="19%" alt="Búsqueda de Bad Bunny" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/player-es.png" width="19%" alt="Reproductor con Tití Me Preguntó" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/lyrics-es.png" width="19%" alt="Letra sincronizada" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/radio-es.png" width="19%" alt="Radios en móvil" />
 </p>
 
 ## Stack

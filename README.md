@@ -1,16 +1,64 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/banner.png" alt="Marea — tu música, en calma" width="100%" />
+</p>
 
-<!--
-**flufyy-ao-909/flufyy-ao-909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hola, soy flufyy 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Construyo <b>Marea</b>, un reproductor de música web y PWA hecho con React, TypeScript y Cloudflare Workers.<br />
+  <sub>I build Marea, a web music player and PWA.</sub>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://marea.flufyy.workers.dev"><img alt="Abrir Marea" src="https://img.shields.io/badge/App-abrir_Marea-e4f77e?style=for-the-badge&labelColor=0b0d09" /></a>
+  <a href="https://discord.gg/7XbMwPkvQ8"><img alt="Discord" src="https://img.shields.io/badge/Discord-Marea_Music-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@marea_music0"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@marea_music0-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+</p>
+
+## Lo que estoy construyendo
+
+### [Marea — tu música, en calma](https://github.com/flufyy-ao-909/marea-music)
+
+Un reproductor de música web y PWA que reúne en una sola app lo que normalmente está repartido entre un reproductor, una biblioteca y una red social:
+
+- Catálogo de YouTube Music con búsqueda, álbumes, artistas y mixes diarios.
+- Reproductor propio con cola, aleatorio, repetir, ecualizador de 10 bandas y reproducción en segundo plano en el móvil.
+- Letras sincronizadas palabra a palabra y varios estilos visuales.
+- Radios por estilo con canciones conocidas y descubrimiento continuo.
+- Biblioteca en la nube, listas compartidas, feed, historias, mensajes y perfiles.
+- PWA instalable, diez idiomas y modo claro y oscuro.
+
+<p align="center">
+  <a href="https://marea.flufyy.workers.dev"><b>Abrir la app →</b></a> ·
+  <a href="https://marea.flufyy.workers.dev/launch">Lanzamiento</a>
+</p>
+
+## Capturas
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/home-desktop-es.png" width="100%" alt="Inicio de Marea en escritorio" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/home-es.png" width="19%" alt="Inicio en móvil" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/search-es.png" width="19%" alt="Búsqueda" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/player-es.png" width="19%" alt="Reproductor" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/lyrics-es.png" width="19%" alt="Letras" />
+  <img src="https://raw.githubusercontent.com/flufyy-ao-909/marea-music/main/docs/assets/screenshots/v2/library-es.png" width="19%" alt="Biblioteca" />
+</p>
+
+## Stack
+
+<p align="center">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img alt="TanStack Start" src="https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square" />
+  <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+</p>
+
+## Encuéntrame
+
+- Web: [marea.flufyy.workers.dev](https://marea.flufyy.workers.dev)
+- Discord: [Marea Music](https://discord.gg/7XbMwPkvQ8)
+- TikTok: [@marea_music0](https://www.tiktok.com/@marea_music0)

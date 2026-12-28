@@ -33,6 +33,22 @@ Un reproductor de música web y PWA que reúne en una sola app lo que normalment
   <a href="https://marea.flufyy.workers.dev/launch">Lanzamiento</a>
 </p>
 
+### [Pulso AI — señales de trading con IA](https://github.com/flufyy-ao-909/pulso-ai)
+
+Extensión de Chrome y Edge que analiza criptomonedas, acciones, fondos e índices y estima **comprar**, **vender** o **esperar**.
+
+- Datos públicos: Binance para cripto y Yahoo Finance para acciones, fondos e índices.
+- Indicadores en local: RSI, MACD, EMA, Bollinger, ATR, ADX, volumen, soporte y resistencia.
+- Señal de la IA con confianza, motivos y riesgos; plan sugerido con entrada, objetivo y stop loss.
+- Lectura de pantalla y seguimiento en vivo en un panel lateral.
+- Aciertos medidos con backtest y registro de señales.
+- Motores: IA local (Gemini Nano), Google Gemini, Groq y OpenRouter.
+
+<p align="center">
+  <a href="https://github.com/flufyy-ao-909/pulso-ai/releases/latest"><b>Descargar la extensión →</b></a> ·
+  <a href="https://github.com/flufyy-ao-909/pulso-ai">Código</a>
+</p>
+
 ## Capturas
 
 <p align="center">

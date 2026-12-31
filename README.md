@@ -5,33 +5,19 @@
 <h1 align="center">Hola, soy flufyy 👋</h1>
 
 <p align="center">
-  Construyo <b>Marea</b>, un reproductor de música web y PWA hecho con React, TypeScript y Cloudflare Workers.<br />
-  <sub>I build Marea, a web music player and PWA.</sub>
+  Construyo <b>Marea</b>, <b>Pulso</b> y <b>Pulso AI</b>: música, mercados e inteligencia artificial.<br />
+  <sub>I build Marea (music), Pulso (markets) and Pulso AI (trading signals).</sub>
 </p>
 
 <p align="center">
   <a href="https://marea.flufyy.workers.dev"><img alt="Abrir Marea" src="https://img.shields.io/badge/App-abrir_Marea-e4f77e?style=for-the-badge&labelColor=0b0d09" /></a>
+  <a href="https://github.com/flufyy-ao-909/pulso"><img alt="Pulso" src="https://img.shields.io/badge/App-Pulso-36CFC9?style=for-the-badge&labelColor=0b0d09" /></a>
+  <a href="https://github.com/flufyy-ao-909/pulso-ai/releases/latest"><img alt="Pulso AI" src="https://img.shields.io/badge/Extensión-Pulso_AI-1f6feb?style=for-the-badge&labelColor=0d1117" /></a>
   <a href="https://discord.gg/7XbMwPkvQ8"><img alt="Discord" src="https://img.shields.io/badge/Discord-Marea_Music-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <a href="https://www.tiktok.com/@marea_music0"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@marea_music0-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 </p>
 
 ## Lo que estoy construyendo
-
-### [Marea — tu música, en calma](https://github.com/flufyy-ao-909/marea-music)
-
-Un reproductor de música web y PWA que reúne en una sola app lo que normalmente está repartido entre un reproductor, una biblioteca y una red social:
-
-- Catálogo de YouTube Music con búsqueda, álbumes, artistas y mixes diarios.
-- Reproductor propio con cola, aleatorio, repetir, ecualizador de 10 bandas y reproducción en segundo plano en el móvil.
-- Letras sincronizadas palabra a palabra y varios estilos visuales.
-- Radios por estilo con canciones conocidas y descubrimiento continuo.
-- Biblioteca en la nube, listas compartidas, feed, historias, mensajes y perfiles.
-- PWA instalable, diez idiomas y modo claro y oscuro.
-
-<p align="center">
-  <a href="https://marea.flufyy.workers.dev"><b>Abrir la app →</b></a> ·
-  <a href="https://marea.flufyy.workers.dev/launch">Lanzamiento</a>
-</p>
 
 ### [Pulso AI — señales de trading con IA](https://github.com/flufyy-ao-909/pulso-ai)
 
@@ -47,6 +33,36 @@ Extensión de Chrome y Edge que analiza criptomonedas, acciones, fondos e índic
 <p align="center">
   <a href="https://github.com/flufyy-ao-909/pulso-ai/releases/latest"><b>Descargar la extensión →</b></a> ·
   <a href="https://github.com/flufyy-ao-909/pulso-ai">Código</a>
+</p>
+
+### [Pulso — terminal de mercados](https://github.com/flufyy-ao-909/pulso)
+
+Terminal de mercados web y de escritorio para seguir precios en vivo, con indicadores, perfil de volumen y **Pulse AI** integrado.
+
+- Gráficos en vivo con velas y varias temporalidades.
+- Indicadores técnicos y perfil de volumen.
+- App de escritorio con Electron y versión web en el navegador.
+- Hecho con TypeScript, React, Express y Vite.
+
+<p align="center">
+  <a href="https://github.com/flufyy-ao-909/pulso"><b>Ver el proyecto →</b></a> ·
+  <a href="https://github.com/flufyy-ao-909/pulso">Código</a>
+</p>
+
+### [Marea — tu música, en calma](https://github.com/flufyy-ao-909/marea-music)
+
+Mi proyecto estrella. Un reproductor de música web y PWA que reúne en una sola app lo que normalmente está repartido entre un reproductor, una biblioteca y una red social:
+
+- Catálogo de YouTube Music con búsqueda, álbumes, artistas y mixes diarios.
+- Reproductor propio con cola, aleatorio, repetir, ecualizador de 10 bandas y reproducción en segundo plano en el móvil.
+- Letras sincronizadas palabra a palabra y varios estilos visuales.
+- Radios por estilo con canciones conocidas y descubrimiento continuo.
+- Biblioteca en la nube, listas compartidas, feed, historias, mensajes y perfiles.
+- PWA instalable, diez idiomas y modo claro y oscuro.
+
+<p align="center">
+  <a href="https://marea.flufyy.workers.dev"><b>Abrir la app →</b></a> ·
+  <a href="https://marea.flufyy.workers.dev/launch">Lanzamiento</a>
 </p>
 
 ## Capturas
@@ -71,10 +87,12 @@ Extensión de Chrome y Edge que analiza criptomonedas, acciones, fondos e índic
   <img alt="TanStack Start" src="https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square" />
   <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+  <img alt="Electron" src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
 </p>
 
 ## Encuéntrame
 
 - Web: [marea.flufyy.workers.dev](https://marea.flufyy.workers.dev)
+- GitHub: [@flufyy-ao-909](https://github.com/flufyy-ao-909)
 - Discord: [Marea Music](https://discord.gg/7XbMwPkvQ8)
 - TikTok: [@marea_music0](https://www.tiktok.com/@marea_music0)

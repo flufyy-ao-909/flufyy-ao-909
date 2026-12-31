@@ -5,20 +5,50 @@
 <h1 align="center">Hola, soy flufyy 👋</h1>
 
 <p align="center">
-  Construyo <b>Marea</b>, <b>Pulso</b>, <b>Pulso AI</b> y <b>Chess Coach</b>: música, mercados, inteligencia artificial y ajedrez.<br />
-  <sub>I build Marea (music), Pulso (markets), Pulso AI (trading signals) and Chess Coach (chess analysis).</sub>
+  Construyo <b>Marea</b>, <b>Chess Coach</b>, <b>Pulso AI</b> y <b>Pulso</b>: música, mercados, inteligencia artificial y ajedrez.<br />
+  <sub>I build Marea (music), Chess Coach (chess analysis), Pulso AI (trading signals) and Pulso (markets).</sub>
 </p>
 
 <p align="center">
   <a href="https://marea.flufyy.workers.dev"><img alt="Abrir Marea" src="https://img.shields.io/badge/App-abrir_Marea-e4f77e?style=for-the-badge&labelColor=0b0d09" /></a>
-  <a href="https://github.com/flufyy-ao-909/pulso"><img alt="Pulso" src="https://img.shields.io/badge/App-Pulso-36CFC9?style=for-the-badge&labelColor=0b0d09" /></a>
-  <a href="https://github.com/flufyy-ao-909/pulso-ai/releases/latest"><img alt="Pulso AI" src="https://img.shields.io/badge/Extensión-Pulso_AI-1f6feb?style=for-the-badge&labelColor=0d1117" /></a>
   <a href="https://github.com/flufyy-ao-909/chess-coach/releases/latest"><img alt="Chess Coach" src="https://img.shields.io/badge/Extensión-Chess_Coach-81b64c?style=for-the-badge&labelColor=0b0d09" /></a>
+  <a href="https://github.com/flufyy-ao-909/pulso-ai/releases/latest"><img alt="Pulso AI" src="https://img.shields.io/badge/Extensión-Pulso_AI-1f6feb?style=for-the-badge&labelColor=0d1117" /></a>
+  <a href="https://github.com/flufyy-ao-909/pulso"><img alt="Pulso" src="https://img.shields.io/badge/App-Pulso-36CFC9?style=for-the-badge&labelColor=0b0d09" /></a>
   <a href="https://discord.gg/7XbMwPkvQ8"><img alt="Discord" src="https://img.shields.io/badge/Discord-Marea_Music-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <a href="https://www.tiktok.com/@marea_music0"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@marea_music0-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 </p>
 
 ## Lo que estoy construyendo
+
+### [Marea — tu música, en calma](https://github.com/flufyy-ao-909/marea-music)
+
+Mi proyecto estrella. Un reproductor de música web y PWA que reúne en una sola app lo que normalmente está repartido entre un reproductor, una biblioteca y una red social:
+
+- Catálogo de YouTube Music con búsqueda, álbumes, artistas y mixes diarios.
+- Reproductor propio con cola, aleatorio, repetir, ecualizador de 10 bandas y reproducción en segundo plano en el móvil.
+- Letras sincronizadas palabra a palabra y varios estilos visuales.
+- Radios por estilo con canciones conocidas y descubrimiento continuo.
+- Biblioteca en la nube, listas compartidas, feed, historias, mensajes y perfiles.
+- PWA instalable, diez idiomas y modo claro y oscuro.
+
+<p align="center">
+  <a href="https://marea.flufyy.workers.dev"><b>Abrir la app →</b></a> ·
+  <a href="https://marea.flufyy.workers.dev/launch">Lanzamiento</a>
+</p>
+
+### [Chess Coach — análisis de ajedrez en Chess.com](https://github.com/flufyy-ao-909/chess-coach)
+
+Extensión de Chrome y Edge que muestra el mejor y el segundo mejor movimiento en Chess.com con Stockfish dentro del navegador, sin servidores externos.
+
+- Dos flechas sobre el tablero: verde para el mejor movimiento y roja para el segundo mejor.
+- Panel flotante con el mejor movimiento, el segundo y el tercero, su evaluación y la profundidad alcanzada.
+- Modos Preciso y Agresivo, con fuerza humana por ELO (1400–2500).
+- Tres niveles de fuerza por tiempo: Rápido (0,5 s), Normal (1 s) y Fuerte (2 s).
+
+<p align="center">
+  <a href="https://github.com/flufyy-ao-909/chess-coach/releases/latest"><b>Descargar la extensión →</b></a> ·
+  <a href="https://github.com/flufyy-ao-909/chess-coach">Código</a>
+</p>
 
 ### [Pulso AI — señales de trading con IA](https://github.com/flufyy-ao-909/pulso-ai)
 
@@ -48,36 +78,6 @@ Terminal de mercados web y de escritorio para seguir precios en vivo, con indica
 <p align="center">
   <a href="https://github.com/flufyy-ao-909/pulso"><b>Ver el proyecto →</b></a> ·
   <a href="https://github.com/flufyy-ao-909/pulso">Código</a>
-</p>
-
-### [Chess Coach — análisis de ajedrez en Chess.com](https://github.com/flufyy-ao-909/chess-coach)
-
-Extensión de Chrome y Edge que muestra el mejor y el segundo mejor movimiento en Chess.com con Stockfish dentro del navegador, sin servidores externos.
-
-- Dos flechas sobre el tablero: verde para el mejor movimiento y roja para el segundo mejor.
-- Panel flotante con el mejor movimiento, el segundo y el tercero, su evaluación y la profundidad alcanzada.
-- Modos Preciso y Agresivo, con fuerza humana por ELO (1400–2500).
-- Tres niveles de fuerza por tiempo: Rápido (0,5 s), Normal (1 s) y Fuerte (2 s).
-
-<p align="center">
-  <a href="https://github.com/flufyy-ao-909/chess-coach/releases/latest"><b>Descargar la extensión →</b></a> ·
-  <a href="https://github.com/flufyy-ao-909/chess-coach">Código</a>
-</p>
-
-### [Marea — tu música, en calma](https://github.com/flufyy-ao-909/marea-music)
-
-Mi proyecto estrella. Un reproductor de música web y PWA que reúne en una sola app lo que normalmente está repartido entre un reproductor, una biblioteca y una red social:
-
-- Catálogo de YouTube Music con búsqueda, álbumes, artistas y mixes diarios.
-- Reproductor propio con cola, aleatorio, repetir, ecualizador de 10 bandas y reproducción en segundo plano en el móvil.
-- Letras sincronizadas palabra a palabra y varios estilos visuales.
-- Radios por estilo con canciones conocidas y descubrimiento continuo.
-- Biblioteca en la nube, listas compartidas, feed, historias, mensajes y perfiles.
-- PWA instalable, diez idiomas y modo claro y oscuro.
-
-<p align="center">
-  <a href="https://marea.flufyy.workers.dev"><b>Abrir la app →</b></a> ·
-  <a href="https://marea.flufyy.workers.dev/launch">Lanzamiento</a>
 </p>
 
 ## Capturas
